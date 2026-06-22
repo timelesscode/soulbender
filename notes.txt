@@ -1,0 +1,6 @@
+spirits should fight back in combat
+sfx
+particles on attacks
+clicking summon shows spirit behind you
+attacking animations
+music
